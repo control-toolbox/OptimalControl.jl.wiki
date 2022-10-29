@@ -1,0 +1,5 @@
+Welcome to the ControlToolbox.jl wiki!
+
+* [Julia package setup tutorial](https://bjack205.github.io/tutorial/2021/07/16/julia_package_setup.html)
+* [Optimisation of the code](https://docs.julialang.org/en/v1/manual/performance-tips/)
+* [Julia and VsCode](https://www.julia-vscode.org/docs/stable/userguide/formatter/)
