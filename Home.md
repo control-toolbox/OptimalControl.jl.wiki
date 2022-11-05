@@ -4,3 +4,4 @@ Welcome to the ControlToolbox.jl wiki!
 * [Optimisation of the code](https://docs.julialang.org/en/v1/manual/performance-tips/)
 * [Julia and VsCode](https://www.julia-vscode.org/docs/stable/userguide/formatter/)
 * [Documentation](https://juliadocs.github.io/Documenter.jl/stable/)
+* Exemple de code + doc + galerie : [SciMLTutorials.jl](https://github.com/SciML/SciMLTutorials.jl)
