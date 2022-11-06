@@ -5,3 +5,4 @@ Welcome to the ControlToolbox.jl wiki!
 * [Julia and VsCode](https://www.julia-vscode.org/docs/stable/userguide/formatter/)
 * [Documentation](https://juliadocs.github.io/Documenter.jl/stable/)
 * Exemple de code + doc + galerie : [SciMLTutorials.jl](https://github.com/SciML/SciMLTutorials.jl)
+* [Exemple de benchmark simple](https://diffeq.sciml.ai/stable/tutorials/faster_ode_example/#Example-Accelerating-a-Non-Stiff-Equation:-The-Lorenz-Equation)
