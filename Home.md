@@ -6,3 +6,4 @@ Welcome to the ControlToolbox.jl wiki!
 * [Documentation](https://juliadocs.github.io/Documenter.jl/stable/)
 * Exemple de code + doc + galerie : [SciMLTutorials.jl](https://github.com/SciML/SciMLTutorials.jl)
 * [Exemple de benchmark simple](https://diffeq.sciml.ai/stable/tutorials/faster_ode_example/#Example-Accelerating-a-Non-Stiff-Equation:-The-Lorenz-Equation)
+* [ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://github.com/SciML/ColPrac)
