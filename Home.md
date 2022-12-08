@@ -1,4 +1,4 @@
-Welcome to the ControlToolbox.jl wiki!
+# Welcome to the ControlToolbox.jl wiki!
 
 * [Julia package setup tutorial](https://bjack205.github.io/tutorial/2021/07/16/julia_package_setup.html)
 * [Optimisation of the code](https://docs.julialang.org/en/v1/manual/performance-tips/)
@@ -9,4 +9,8 @@ Welcome to the ControlToolbox.jl wiki!
 * [ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://github.com/SciML/ColPrac)
 * [SciML Style Guide for Julia](https://docs.sciml.ai/SciMLStyle/stable/#SciML-Style-Guide-for-Julia)
 * [Recipe for plot](https://github.com/JuliaPlots/RecipesBase.jl) : au lieu de redéfinir plot.
-* [Register your Julia package](https://www.juliabloggers.com/tips-and-tricks-to-register-your-first-julia-package/)
+
+## Register your Julia package
+
+* [Tips and tricks](https://www.juliabloggers.com/tips-and-tricks-to-register-your-first-julia-package/)
+* [TagBot](https://github.com/marketplace/actions/julia-tagbot)
