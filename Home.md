@@ -9,3 +9,4 @@ Welcome to the ControlToolbox.jl wiki!
 * [ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://github.com/SciML/ColPrac)
 * [SciML Style Guide for Julia](https://docs.sciml.ai/SciMLStyle/stable/#SciML-Style-Guide-for-Julia)
 * [Recipe for plot](https://github.com/JuliaPlots/RecipesBase.jl) : au lieu de redéfinir plot.
+* [Register your Julia package](https://www.juliabloggers.com/tips-and-tricks-to-register-your-first-julia-package/)
