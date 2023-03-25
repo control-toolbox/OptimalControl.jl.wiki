@@ -1,1 +1,1 @@
-Deprecated
+# OptimalControl.jl wiki
