@@ -7,11 +7,9 @@ If your package's name is `MyPackage.jl` and is contained in the root directory 
 
 ```julia
 macro documentation()
-    Pkg.activate()
-    Pkg.develop(path=pwd())
     Pkg.activate("docs")
+    Pkg.develop(path=pwd())
     include("docs/make.jl")
-    Pkg.activate("")
     package=split(split(pwd(), "/")[end], ".")[1]
     Pkg.rm(package)
 end
