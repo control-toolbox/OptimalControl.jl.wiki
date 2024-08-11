@@ -3,7 +3,7 @@ While it does not seem possible to add a dependence towards the current package 
 julia> Pkg.develop(path="/home/jcaillau/OptimalControl.jl"); include("make.jl"); Pkg.rm("OptimalControl")
 ```
 
-If your package's name is `MyPackage.jl` and is contained in the root directory `MyPackage`, you can make a macro to do the documentation:
+If your package's name is `MyPackage.jl` and is contained in the root directory `MyPackage` or `MyPackage.jl`, you can make a macro to do the documentation:
 
 ```julia
 macro documentation()
