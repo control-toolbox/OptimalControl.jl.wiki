@@ -15,4 +15,8 @@ macro documentation()
 end
 ```
 
-Just put the macro in the file: `~/julia/config/startup.jl` don't forgetting a `using Pkg`.
+Just put the macro in the file: `~/julia/config/startup.jl` don't forgetting a `using Pkg`. The macro is called in the root package.
+
+```julia
+@documentation
+```
